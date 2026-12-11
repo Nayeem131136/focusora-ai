@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="164" viewBox="0 0 1200 164" role="img" aria-label="Statuses: focused, looking away, eyes closed, phone in view, face not detected">
+<style>.on{opacity:0;animation:on 12.0s linear infinite}
+@keyframes on{0%{opacity:0}2%,18%{opacity:1}20%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.on{animation:none}}</style>
+<rect width="1200" height="164" rx="18" fill="#07090e"/><g font-family="Segoe UI,Helvetica,Arial,sans-serif"><g transform="translate(40 36)"><rect width="208" height="92" rx="14" fill="#0d1119" stroke="#212a39"/>
+<rect class="on" style="animation-delay:0.0s" width="208" height="92" rx="14" fill="#34d399" fill-opacity=".14" stroke="#34d399" stroke-width="2.5"/>
+<circle cx="104" cy="24" r="7" fill="#34d399"/>
+<text x="104" y="55" text-anchor="middle" font-size="15" font-weight="800" fill="#eef3f8">FOCUSED</text>
+<text x="104" y="77" text-anchor="middle" font-size="11" fill="#94a1b5">Facing the screen</text></g><g transform="translate(268 36)"><rect width="208" height="92" rx="14" fill="#0d1119" stroke="#212a39"/>
+<rect class="on" style="animation-delay:2.4s" width="208" height="92" rx="14" fill="#f87171" fill-opacity=".14" stroke="#f87171" stroke-width="2.5"/>
+<circle cx="104" cy="24" r="7" fill="#f87171"/>
+<text x="104" y="55" text-anchor="middle" font-size="15" font-weight="800" fill="#eef3f8">LOOKING AWAY</text>
+<text x="104" y="77" text-anchor="middle" font-size="11" fill="#94a1b5">Estimated gaze is off screen</text></g><g transform="translate(496 36)"><rect width="208" height="92" rx="14" fill="#0d1119" stroke="#212a39"/>
+<rect class="on" style="animation-delay:4.8s" width="208" height="92" rx="14" fill="#fb923c" fill-opacity=".14" stroke="#fb923c" stroke-width="2.5"/>
+<circle cx="104" cy="24" r="7" fill="#fb923c"/>
+<text x="104" y="55" text-anchor="middle" font-size="15" font-weight="800" fill="#eef3f8">EYES CLOSED</text>
+<text x="104" y="77" text-anchor="middle" font-size="11" fill="#94a1b5">Closed for a while, not a blink</text></g><g transform="translate(724 36)"><rect width="208" height="92" rx="14" fill="#0d1119" stroke="#212a39"/>
+<rect class="on" style="animation-delay:7.2s" width="208" height="92" rx="14" fill="#e879f9" fill-opacity=".14" stroke="#e879f9" stroke-width="2.5"/>
+<circle cx="104" cy="24" r="7" fill="#e879f9"/>
+<text x="104" y="55" text-anchor="middle" font-size="15" font-weight="800" fill="#eef3f8">PHONE IN VIEW</text>
+<text x="104" y="77" text-anchor="middle" font-size="11" fill="#94a1b5">A phone is in the frame</text></g><g transform="translate(952 36)"><rect width="208" height="92" rx="14" fill="#0d1119" stroke="#212a39"/>
+<rect class="on" style="animation-delay:9.6s" width="208" height="92" rx="14" fill="#9ca3af" fill-opacity=".14" stroke="#9ca3af" stroke-width="2.5"/>
+<circle cx="104" cy="24" r="7" fill="#9ca3af"/>
+<text x="104" y="55" text-anchor="middle" font-size="15" font-weight="800" fill="#eef3f8">FACE NOT DETECTED</text>
+<text x="104" y="77" text-anchor="middle" font-size="11" fill="#94a1b5">You left the frame</text></g></g></svg>

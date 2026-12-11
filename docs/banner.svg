@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="FOCUSORA AI. Your Eyes Reveal Your Focus.">
+<style>
+.blink{animation:blink 5s infinite} .look{animation:look 8s ease-in-out infinite}
+.scan{animation:scan 3.6s ease-in-out infinite} .in{animation:in 1s ease-out both} .d1{animation-delay:.25s} .d2{animation-delay:.5s}
+.dot{animation:pulse 1.6s ease-in-out infinite}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+@keyframes look{0%,20%,100%{transform:translate(0,0)}30%,42%{transform:translate(-14px,0)}55%,68%{transform:translate(14px,0)}78%,88%{transform:translate(0,5px)}}
+@keyframes scan{0%,100%{transform:translateY(0)}50%{transform:translateY(184px)}}
+@keyframes in{from{opacity:0;transform:translateY(14px)}}
+@keyframes pulse{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="360" rx="22" fill="#07090e"/>
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<text class="in" x="70" y="130" font-size="22" font-weight="700" fill="#3df5a4">AI attention and productivity tracking</text>
+<text class="in d1" x="66" y="205" font-size="66" font-weight="800" fill="#eef3f8">FOCUSORA <tspan fill="#3df5a4">AI</tspan></text>
+<text class="in d2" x="70" y="256" font-size="28" fill="#94a1b5">Your Eyes Reveal Your Focus.</text>
+<circle class="dot" cx="76" cy="298" r="6" fill="#3df5a4"/><text x="92" y="304" font-size="17" fill="#94a1b5">Runs on your device. Video is never uploaded.</text>
+</g>
+<path d="M740 94V60H774M1096 60H1130V94M1130 266V300H1096M774 300H740V266" fill="none" stroke="#3df5a4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="blink" style="transform-origin:870px 170px">
+<path d="M826 170Q870 136 914 170Q870 202 826 170Z" fill="#0d1119" stroke="#3df5a4" stroke-width="2.5"/>
+<g class="look"><circle cx="870" cy="170" r="13" fill="none" stroke="#22d3ee" stroke-width="2.5"/><circle cx="870" cy="170" r="5" fill="#22d3ee"/></g></g><g class="blink" style="transform-origin:1000px 170px">
+<path d="M956 170Q1000 136 1044 170Q1000 202 956 170Z" fill="#0d1119" stroke="#3df5a4" stroke-width="2.5"/>
+<g class="look"><circle cx="1000" cy="170" r="13" fill="none" stroke="#22d3ee" stroke-width="2.5"/><circle cx="1000" cy="170" r="5" fill="#22d3ee"/></g></g>
+<line class="scan" x1="756" x2="1114" y1="86" y2="86" stroke="#22d3ee" stroke-width="2" opacity=".7"/>
+</svg>
