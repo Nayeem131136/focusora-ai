@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="docs/logo.svg" alt="FOCUSORA AI logo" width="120">
+</p>
+
+<p align="center">
   <img src="docs/banner.svg" alt="FOCUSORA AI — Your Eyes Reveal Your Focus." width="100%">
 </p>
 
@@ -174,6 +178,6 @@ tests/          unit and browser tests
 docs/           README artwork
 ```
 
----
-
-<p align="center"><b>FOCUSORA AI</b> — Your Eyes Reveal Your Focus.</p>
+<p align="center">
+  <img src="docs/footer.svg" alt="FOCUSORA AI — Your Eyes Reveal Your Focus." width="100%">
+</p>
