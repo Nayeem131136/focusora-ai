@@ -67,6 +67,8 @@ dialog { margin: auto; background: var(--surface); color: var(--fg); border: 1px
 dialog::backdrop { background: rgb(0 0 0 / .65); backdrop-filter: blur(3px); }
 
 .glass { background: color-mix(in srgb, var(--surface) 72%, transparent); backdrop-filter: blur(12px); border: 1px solid color-mix(in srgb, var(--fg) 12%, transparent); }
+.logo-blink { animation: logo-blink 5s infinite; }
+@keyframes logo-blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
 .rise { animation: rise .45s ease-out both; }
 .toast { animation: rise .25s ease-out both; }
 .scan { animation: scan 4.5s ease-in-out infinite; }

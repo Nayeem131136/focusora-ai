@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="docs/logo.svg" alt="FOCUSORA AI logo" width="120">
-</p>
-
-<p align="center">
   <img src="docs/banner.svg" alt="FOCUSORA AI — Your Eyes Reveal Your Focus." width="100%">
 </p>
 
